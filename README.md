@@ -14,7 +14,7 @@ An AI-powered command-line interface assistant that instantly translates natural
 ## Installation
 
 ```bash
-pip install howto-cli
+pip install howto-cli-ai
 ```
 
 ## Quick Start
@@ -179,7 +179,11 @@ cat ~/.howto-cli/config.json  # Verify persistent configuration
 # Clone and install
 git clone https://github.com/yourusername/howto-cli.git
 cd howto-cli
+# For local development (cloning from source)
 pip install -e ".[dev]"
+
+# For regular installation from PyPI
+pip install howto-cli-ai
 ```
 
 ### Development Commands

@@ -57,7 +57,19 @@ EOF
 
 ## 🚀 Publishing Process
 
-### Step 1: Prepare the Package
+### Step 1: Check Package Name Availability
+
+First, check if `howto-cli-ai` is available on PyPI:
+
+```bash
+# Check if package name is available
+pip search howto-cli-ai
+
+# Also check the package name directly on pypi.org
+# https://pypi.org/project/howto-cli-ai/
+```
+
+### Step 2: Prepare the Package
 
 ```bash
 # Ensure your working directory is clean
@@ -104,7 +116,7 @@ twine upload --repository testpypi dist/*
 
 ```bash
 # Install from Test PyPI
-pip install --index-url https://test.pypi.org/simple/ howto-cli
+pip install --index-url https://test.pypi.org/simple/ howto-cli-ai
 
 # Test installation
 how setup
@@ -125,7 +137,7 @@ twine upload dist/*
 
 ```bash
 # Install from production PyPI
-pip install howto-cli
+pip install howto-cli-ai
 
 # Test the installation
 how setup
@@ -268,4 +280,4 @@ Set `PYPI_API_TOKEN` in your GitHub repository secrets.
 
 ---
 
-🎉 **Congratulations!** Once you complete this guide, users worldwide can install your package with `pip install howto-cli`!
+🎉 **Congratulations!** Once you complete this guide, users worldwide can install your package with `pip install howto-cli-ai`!
