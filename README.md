@@ -7,7 +7,7 @@ An AI-powered command-line interface assistant that instantly translates natural
 - 🧠 **Natural Language Processing**: Convert plain English descriptions into accurate shell commands
 - 🔒 **Safety First**: All generated commands require explicit confirmation before execution
 - 🔄 **Multi-Provider Support**: Works with Google Gemini, OpenAI, and Groq APIs
-- 💾 **Persistent Configuration**: Settings saved to `$HOME/.howto-cli/config.json`
+- 💾 **Persistent Configuration**: Settings saved to `$HOME/.howto-cli-ai/config.json`
 - 🌍 **Cross-Platform**: Generates compatible commands for Linux, macOS, and Windows
 - 🎯 **Smart Context Detection**: Automatically detects operating system and shell environment
 
@@ -47,7 +47,7 @@ The `how setup` command provides an enhanced interactive wizard for:
 
 ### Persistent Configuration
 
-Configuration is automatically saved to `$HOME/.howto-cli/config.json`:
+Configuration is automatically saved to `$HOME/.howto-cli-ai/config.json`:
 - **API Keys**: Securely stored in JSON format with fallback to environment variables
 - **Default Provider**: Your chosen provider is remembered across sessions  
 - **Multiple Providers**: Configure all three providers and switch between them easily
@@ -55,7 +55,7 @@ Configuration is automatically saved to `$HOME/.howto-cli/config.json`:
 
 ```bash
 # Location of config file
-$HOME/.howto-cli/config.json
+$HOME/.howto-cli-ai/config.json
 
 # Example config structure
 {
@@ -115,7 +115,7 @@ how to kill all processes running on port 3000
 how setup  # Re-run setup and choose different provider
 
 # Check current configuration
-cat $HOME/.howto-cli/config.json
+cat $HOME/.howto-cli-ai/config.json
 
 # Use environment variables (alternative to config file)
 export OPENAI_API_KEY="sk-your-key"
@@ -162,14 +162,14 @@ how setup  # Re-run to test your selected provider
 echo $GEMINI_API_KEY  # Verify your environment variable
 
 # Check config
-cat ~/.howto-cli/config.json  # Verify persistent configuration
+cat ~/.howto-cli-ai/config.json  # Verify persistent configuration
 ```
 
 ### Common Issues
 
 - **"No API keys configured"**: Run `how setup` to configure your provider
 - **"Provider failed"**: Check your API key and network connection
-- **"Config file corrupted"**: Delete `~/.howto-cli/config.json` and re-run setup
+- **"Config file corrupted"**: Delete `~/.howto-cli-ai/config.json` and re-run setup
 
 ## Development
 

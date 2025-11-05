@@ -44,7 +44,7 @@ class TestConfig:
                     del os.environ[key]
             
             # Clean up existing config file for this test
-            config_dir = Path.home() / ".howto-cli"
+            config_dir = Path.home() / ".howto-cli-ai"
             if config_dir.exists():
                 shutil.rmtree(config_dir)
             

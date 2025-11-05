@@ -22,7 +22,7 @@ The system SHALL securely manage API keys for LLM providers.
 
 #### Scenario: Persistent configuration storage
 - **WHEN** user runs `how setup` command
-- **THEN** configuration is saved to `$HOME/.howto-cli/config.json`
+- **THEN** configuration is saved to `$HOME/.howto-cli-ai/config.json`
 - **AND** API keys are stored securely in the configuration file
 - **AND** configuration persists across system reboots
 

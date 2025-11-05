@@ -77,7 +77,7 @@ class Config(BaseModel):
     def get_config_dir() -> Path:
         """Get the configuration directory path."""
         home = Path.home()
-        config_dir = home / ".howto-cli"
+        config_dir = home / ".howto-cli-ai"
         config_dir.mkdir(exist_ok=True)
         return config_dir
     
